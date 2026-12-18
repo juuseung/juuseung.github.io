@@ -6,7 +6,7 @@ subtitle: <h5 class="post-description"> Ph.D. student @ <a href="https://enginee
 order: 0
 profile:
   align: right
-  image: Juseung.jpg
+  image: Juseung_new.PNG
   image_circular: false # crops the image to make it circular
   # more_info: >
   #   <p>301 Davis Hall</p>
