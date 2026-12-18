@@ -29,10 +29,10 @@ latest_posts:
 
 <!-- Hi! This page hasn't been updated yet. -->
 Hi! I am a Ph.D. student at [University at Buffalo, SUNY Computer Science & Engineering](https://engineering.buffalo.edu/computer-science-engineering.html), advised by Dr. [Xi Lu](https://www.lu-xi.net/).
-My research explores how human-AI collaboration and data-driven tracking tools can support personal informatics and midlife health, empowering non-experts to understand and manage complex, often stigmatized health data.
+My research explores how **human-AI collaboration** and **personal informatics** can help people understand and manage their health in everyday life.
 
 
-I completed my B.S. and M.S. in [Computer Science](https://www.iit.edu/computer-science) at [Illinois Institute of Technology](https://www.iit.edu/) where I was advised by Dr. [Boris Glavic](https://cs.uic.edu/profiles/glavic-boris/) as part of [IIT DBGroup](https://www.cs.uic.edu/~bglavic/dbgroup/).
+I received my B.S. and M.S. in [Computer Science](https://www.iit.edu/computer-science) from the [Illinois Institute of Technology](https://www.iit.edu/) where I worked with Dr. [Boris Glavic](https://cs.uic.edu/profiles/glavic-boris/) on interactive explanations for database queries as part of [IIT DBGroup](https://www.cs.uic.edu/~bglavic/dbgroup/).
 
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
