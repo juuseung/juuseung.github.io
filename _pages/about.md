@@ -28,11 +28,13 @@ latest_posts:
 ---
 
 <!-- Hi! This page hasn't been updated yet. -->
-Hi! I am a Ph.D. student at [University at Buffalo, SUNY Computer Science & Engineering](https://engineering.buffalo.edu/computer-science-engineering.html), advised by Dr. [Xi Lu](https://www.lu-xi.net/).
-My research explores how **human-AI collaboration** and **personal informatics** can help people understand and manage their health in everyday life.
+Hi! I am currently a Ph.D. candidate in Computer Science & Engineering at [University at Buffalo, SUNY](https://engineering.buffalo.edu/computer-science-engineering.html), advised by Dr. [Xi Lu](https://www.lu-xi.net/).
+My research lies at the intersection of **Human-Computer Interaction**, **Human-AI Collaboration**, and **Personal Informatics**, with a particular focus on health and well-being.
 
+I investigate how individuals and their close relationships make sense of, communicate, and collaboratively manage everyday health experiences.
+I am particularly interested in how technologies can support mutual understanding and care while respecting individual autonomy, privacy, and personal boundaries.
 
-I received my B.S. and M.S. in [Computer Science](https://www.iit.edu/computer-science) from the [Illinois Institute of Technology](https://www.iit.edu/) where I worked with Dr. [Boris Glavic](https://cs.uic.edu/profiles/glavic-boris/) on interactive explanations for database queries as part of [IIT DBGroup](https://www.cs.uic.edu/~bglavic/dbgroup/).
+Previously, I received my B.S. and M.S. in [Computer Science](https://www.iit.edu/computer-science) from the [Illinois Institute of Technology](https://www.iit.edu/), where I worked with Dr. [Boris Glavic](https://cs.uic.edu/profiles/glavic-boris/) on interactive explanations for database queries as part of [IIT DBGroup](https://www.cs.uic.edu/~bglavic/dbgroup/).
 
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.

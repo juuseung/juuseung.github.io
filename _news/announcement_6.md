@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-09-11
+date: 2026-10-10
 inline: true
 related_posts: false
 ---
 
-✨ Submitted one paper to CHI 2026!
+✈️ Attending [CSCW 2026](https://cscw.acm.org/2026/)📍Salt Lake City, Utah!
