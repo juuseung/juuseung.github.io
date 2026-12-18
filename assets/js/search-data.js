@@ -402,7 +402,7 @@ ninja.data = [{
           section: "News",},{id: "news-️-attending-cscw-2026-salt-lake-city-utah",
           title: '✈️ Attending CSCW 2026📍Salt Lake City, Utah!',
           description: "",
-          section: "News",},{id: "news-my-first-author-paper-on-collaborative-health-management-among-midlife-couples-has-been-accepted-to-chi-2027-https-chi2027-acm-org-see-you-at-chi",
+          section: "News",},{id: "news-my-first-author-paper-on-collaborative-health-management-among-midlife-couples-has-been-accepted-to-chi-2027-see-you-at-chi",
           title: '📄 My first-author paper on collaborative health management among midlife couples has been...',
           description: "",
           section: "News",},{id: "projects-project-1",
