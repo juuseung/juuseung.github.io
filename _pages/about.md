@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <h5 class="post-description"> Ph.D. student @ <a href="https://engineering.buffalo.edu/computer-science-engineering.html">University at Buffalo, SUNY Computer Science & Engineering</a> </h5>
+subtitle: <h5 class="post-description"> Ph.D. Candidate @ <a href="https://engineering.buffalo.edu/computer-science-engineering.html">University at Buffalo, SUNY Computer Science & Engineering</a> </h5>
 order: 0
 profile:
   align: right
@@ -19,7 +19,7 @@ social: false # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: #5 # leave blank to include all the news in the `_news` folder
+  limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
